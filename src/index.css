@@ -1,0 +1,45 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#ececec;
+  font-family:
+  Inter,
+  sans-serif;
+
+  display:flex;
+  justify-content:center;
+}
+
+#root{
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+.app{
+  width:100%;
+  max-width:390px;
+  background:#fff;
+  min-height:100vh;
+  overflow:hidden;
+}
+
+/* COMMON BUTTON STYLE */
+
+button{
+  transition:0.3s;
+}
+
+button:hover{
+  opacity:0.92;
+}
+
+/* COMMON SECTION GAP */
+
+section{
+  width:100%;
+}

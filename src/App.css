@@ -1,0 +1,17 @@
+body{
+  margin: 0;
+  background: #efefef;
+  font-family: sans-serif;
+}
+
+#root{
+  display: flex;
+  justify-content: center;
+}
+
+.app{
+  width: 100%;
+  max-width: 390px;
+  background: #fff;
+  min-height: 100vh;
+}
